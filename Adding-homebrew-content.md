@@ -26,7 +26,7 @@ Note: If the file path includes `@world` substring, it would be replaced with th
 In addition, this is better done with the Foundry server turned off, as it likes to overwrite the manifest's content.
 
 ## 3. In settings
-You can set the homebrew folder for your custom materials in the settings of PF2e Monster Parts module. This should be a path to a folder, not to a file. At the moment, this folder can only contain material data in json files.
+You can set the homebrew folder for your custom materials in the settings of PF2e Monster Parts module. This should be a **path to a folder**, not to a file. At the moment, this folder can only contain material data in json files.
 
 # Material data structure
 Material data is stored in json format, with the following properties:
@@ -46,6 +46,8 @@ Material data is stored in json format, with the following properties:
   - levelMax: optional number, maximum level to apply this effect. If not set, then no maximum level (same as header label)
   - type: "RuleElement", currently mandatory
   - rule: any valid rule element
+
+You can have a single material per file, or an array of materials.
 
 ### Localized Entry
 Can be used instead of simple string to support localization. Simple string are not localized
