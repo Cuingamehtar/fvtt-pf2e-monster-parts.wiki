@@ -41,6 +41,7 @@ Material data is stored in json format, with the following properties:
     - levelMin: number, minimum level to show this label at
     - levelMax: optional number, maximum level to show this label at. If not set, then no maximum level
     - text: string or Localized Entry
+    - sort: optional number, used to order lines in header.
 - effects: array of actual working automation effects. Currently only rule elements are supported, more to come later
   - levelMin: number, minimum level to apply this effect (same as header label)
   - levelMax: optional number, maximum level to apply this effect. If not set, then no maximum level (same as header label)
