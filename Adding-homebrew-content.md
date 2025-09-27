@@ -73,7 +73,7 @@ Example:
 ```
 
 # Example homebrew material
-This will create a material that can be applied to weapons and is dropped by npcs that have "Sneak Attack" ability
+This will create a material that can be applied to weapons and is provided by NPCs that have "Sneak Attack" ability
 ```json
 {
   "type": "imbuement",
