@@ -6,7 +6,7 @@ If you want to use and distribute custom materials as part of your module, add t
 {
     "pf2e-monster-parts": {
       "homebrewFiles": [
-        "pat/to/my/homebrew/json.json"
+        "path/to/my/homebrew/json.json"
       ]
     }
 ```
@@ -18,7 +18,7 @@ If you intend to keep the homebrew content in your world, add the following flag
 {
     "pf2e-monster-parts": {
       "homebrewFiles": [
-        "pat/to/my/homebrew/json.json"
+        "path/to/my/homebrew/json.json"
       ]
     }
 ```
