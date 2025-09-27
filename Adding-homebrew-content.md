@@ -76,124 +76,124 @@ Example:
 This will create a material that can be applied to weapons and is dropped by npcs that have "Sneak Attack" ability
 ```json
 {
-	"type": "imbuement",
-    "key": "imbue:precision",
-    "label": "Precision",
-    "itemPredicate": [
-        "item:type:weapon"
-    ],
-    "monsterPredicate": [
-        "item:type:action",
-        "item:slug:sneak-attack"
-    ],
-    "header": {
-        "description": "This weapon is particularly stabby to off-guard opponents.",
-        "labels": [
-            {
-                "levelMin": 4,
-                "levelMax": 5,
-                "text": "Strikes with this weapon deal additional 1 precision damage to off-guard targets."
-            },
-            {
-                "levelMin": 6,
-                "levelMax": 9,
-                "text": "Strikes with this weapon deal additional 1d4 precision damage to off-guard targets."
-            },
-            {
-                "levelMin": 10,
-                "levelMax": 13,
-                "text": "Strikes with this weapon deal additional 1d6 precision damage to off-guard targets."
-            },
-            {
-                "levelMin": 14,
-                "levelMax": 17,
-                "text": "Strikes with this weapon deal additional 1d8 precision damage to off-guard targets."
-            },
-            {
-                "levelMin": 18,
-                "text": "Strikes with this weapon deal additional 1d10 precision damage to off-guard targets."
-            }
-        ]
-    },
-    "effects": [
-        {
-            "levelMin": 4,
-            "levelMax": 5,
-            "type": "RuleElement",
-            "rule": {
-                "category": "precision",
-                "value": "1",
-                "key": "FlatModifier",
-                "predicate": [
-                    "target:condition:off-guard"
-                ],
-                "selector": "{item|_id}-damage",
-				"label": "Precision"
-            }
-        },
-        {
-            "levelMin": 6,
-            "levelMax": 9,
-            "type": "RuleElement",
-            "rule": {
-                "category": "precision",
-                "diceNumber": 1,
-                "dieSize": "d4",
-                "key": "DamageDice",
-                "predicate": [
-                    "target:condition:off-guard"
-                ],
-                "selector": "{item|_id}-damage",
-				"label": "Precision"
-            }
-        },
-        {
-            "levelMin": 10,
-            "levelMax": 13,
-            "type": "RuleElement",
-            "rule": {
-                "category": "precision",
-                "diceNumber": 1,
-                "dieSize": "d6",
-                "key": "DamageDice",
-                "predicate": [
-                    "target:condition:off-guard"
-                ],
-                "selector": "{item|_id}-damage",
-				"label": "Precision"
-            }
-        },
-        {
-            "levelMin": 14,
-            "levelMax": 17,
-            "type": "RuleElement",
-            "rule": {
-                "category": "precision",
-                "diceNumber": 1,
-                "dieSize": "d8",
-                "key": "DamageDice",
-                "predicate": [
-                    "target:condition:off-guard"
-                ],
-                "selector": "{item|_id}-damage",
-				"label": "Precision"
-            }
-        },
-        {
-            "levelMin": 18,
-            "type": "RuleElement",
-            "rule": {
-                "category": "precision",
-                "diceNumber": 1,
-                "dieSize": "d10",
-                "key": "DamageDice",
-                "predicate": [
-                    "target:condition:off-guard"
-                ],
-                "selector": "{item|_id}-damage",
-				"label": "Precision"
-            }
-        }
+  "type": "imbuement",
+  "key": "imbue:precision",
+  "label": "Precision",
+  "itemPredicate": [
+    "item:type:weapon"
+  ],
+  "monsterPredicate": [
+    "item:type:action",
+    "item:slug:sneak-attack"
+  ],
+  "header": {
+    "description": "This weapon is particularly stabby to off-guard opponents.",
+    "labels": [
+      {
+        "levelMin": 4,
+        "levelMax": 5,
+        "text": "Strikes with this weapon deal additional 1 precision damage to off-guard targets."
+      },
+      {
+        "levelMin": 6,
+        "levelMax": 9,
+        "text": "Strikes with this weapon deal additional 1d4 precision damage to off-guard targets."
+      },
+      {
+        "levelMin": 10,
+        "levelMax": 13,
+        "text": "Strikes with this weapon deal additional 1d6 precision damage to off-guard targets."
+      },
+      {
+        "levelMin": 14,
+        "levelMax": 17,
+        "text": "Strikes with this weapon deal additional 1d8 precision damage to off-guard targets."
+      },
+      {
+        "levelMin": 18,
+        "text": "Strikes with this weapon deal additional 1d10 precision damage to off-guard targets."
+      }
     ]
+  },
+  "effects": [
+    {
+      "levelMin": 4,
+      "levelMax": 5,
+      "type": "RuleElement",
+      "rule": {
+        "category": "precision",
+        "value": "1",
+        "key": "FlatModifier",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "selector": "{item|_id}-damage",
+        "label": "Precision"
+      }
+    },
+    {
+      "levelMin": 6,
+      "levelMax": 9,
+      "type": "RuleElement",
+      "rule": {
+        "category": "precision",
+        "diceNumber": 1,
+        "dieSize": "d4",
+        "key": "DamageDice",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "selector": "{item|_id}-damage",
+        "label": "Precision"
+      }
+    },
+    {
+      "levelMin": 10,
+      "levelMax": 13,
+      "type": "RuleElement",
+      "rule": {
+        "category": "precision",
+        "diceNumber": 1,
+        "dieSize": "d6",
+        "key": "DamageDice",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "selector": "{item|_id}-damage",
+        "label": "Precision"
+      }
+    },
+    {
+      "levelMin": 14,
+      "levelMax": 17,
+      "type": "RuleElement",
+      "rule": {
+        "category": "precision",
+        "diceNumber": 1,
+        "dieSize": "d8",
+        "key": "DamageDice",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "selector": "{item|_id}-damage",
+        "label": "Precision"
+      }
+    },
+    {
+      "levelMin": 18,
+      "type": "RuleElement",
+      "rule": {
+        "category": "precision",
+        "diceNumber": 1,
+        "dieSize": "d10",
+        "key": "DamageDice",
+        "predicate": [
+          "target:condition:off-guard"
+        ],
+        "selector": "{item|_id}-damage",
+        "label": "Precision"
+      }
+    }
+  ]
 }
 ```
