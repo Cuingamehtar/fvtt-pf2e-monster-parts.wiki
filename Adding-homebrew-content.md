@@ -30,7 +30,7 @@ You can set the homebrew folder for your custom materials in the settings of PF2
 
 # Material data structure
 Material data is stored in json format, with the following properties:
-- type: "refienement" or "imbuement"
+- type: "refinement" or "imbuement"
 - key: unique material key. It is used to keep track of this material in monster parts and refined items
 - label: string or Localized Entry (see below) - Material name
 - description: optional HTML string or Localized Entry - detailed description of the material and its effects
