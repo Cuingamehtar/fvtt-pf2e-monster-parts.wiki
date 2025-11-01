@@ -44,11 +44,7 @@ Material data is stored in json format, with the following properties:
     - text: string or Localized Entry
     - predicate: optional predicate when to show this label
     - sort: optional number, used to order lines in header.
-- effects: array of actual working automation effects. Currently only rule elements are supported, more to come later
-  - levelMin: number, minimum level to apply this effect (same as header label)
-  - levelMax: optional number, maximum level to apply this effect. If not set, then no maximum level (same as header label)
-  - type: "RuleElement", currently mandatory
-  - rule: any valid rule element
+- effects: array of Material Effects - actual working automation effects (see below).
 
 You can have a single material per file, or an array of materials.
 
@@ -57,6 +53,22 @@ Can be used instead of simple string to support localization. Simple string are 
 - type: "key"
 - key: localization file key (ex. "pf2e-monster-parts.data.refinement.bludgeoning")
 - parameters: object, where keys are strings to be replaced, and values are either replacement strings or Localized Entries
+
+### Material Effect
+All material effects share the following properties:
+- levelMin: number, minimum level to apply this effect (same as header label)
+- levelMax: optional number, maximum level to apply this effect. If not set, then no maximum level (same as header label)
+- type: material effect type (see below)
+
+#### RuleElement
+Creates a rule element on the item update. Only has one additional property
+- rule: any valid rule element
+
+#### Alteration
+Used for modifying a property value that can't be updated with ItemAlteration rule element. Currently supports setting only numerical value. Prefer ItemAlteration rule element when possible. Has the following properties:
+- property: string, item's property you want to change
+- value: number, value to set
+- editData: optional boolean, defaults to false - set to true to update the item's data instead of changing the value in memory. Set it to true, when the value just doesn't update otherwise. IMPORTANT: works as an item update with no additional safeguards.
 
 Example:
 ```json
