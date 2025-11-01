@@ -29,13 +29,13 @@ In addition, this is better done with the Foundry server turned off, as it likes
 You can set the homebrew folder for your custom materials in the settings of PF2e Monster Parts module. This should be a **path to a folder**, not to a file. At the moment, this folder can only contain material data in json files.
 
 # Material data structure
-Material data is stored in json format, with the following properties:
+Material data is stored in json format, with the following properties (property is required unless marked as optional):
 - type: "refinement" or "imbuement"
 - key: unique material key. It is used to keep track of this material in monster parts and refined items
 - label: string or Localized Entry (see below) - Material name
 - description: optional HTML string or Localized Entry - detailed description of the material and its effects
 - itemPredicate: PF2e system predicate to check if the material can be applied to a refined item
-- monsterPredicate: PF2e system predicate to check if the monster produces such material. This is checked against both the monster roll options and their items' roll options
+- monsterPredicate: PF2e system predicate to check if the monster produces such material. This is checked against both the monster roll options and their items' roll options. Use "[]" as a catch-all predicate.
 - header:
   - description: optional string or Localized Entry - short description that is shown in the refined item header
   - labels: array of labels that are shown in the refined item header
@@ -44,7 +44,7 @@ Material data is stored in json format, with the following properties:
     - text: string or Localized Entry
     - predicate: optional predicate when to show this label
     - sort: optional number, used to order lines in header.
-- effects: array of Material Effects - actual working automation effects (see below).
+- effects: optional array of Material Effects - actual working automation effects (see below).
 
 You can have a single material per file, or an array of materials.
 
@@ -52,7 +52,7 @@ You can have a single material per file, or an array of materials.
 Can be used instead of simple string to support localization. Simple string are not localized
 - type: "key"
 - key: localization file key (ex. "pf2e-monster-parts.data.refinement.bludgeoning")
-- parameters: object, where keys are strings to be replaced, and values are either replacement strings or Localized Entries
+- parameters: optional object, where keys are strings to be replaced, and values are either replacement strings or Localized Entries
 
 Example:
 ```json
