@@ -40,14 +40,6 @@ You now have an item that's ready to be receive monster parts to increase its le
 
 <img width="557" height="551" alt="image" src="https://github.com/user-attachments/assets/e8bddf7e-c54c-47b5-be52-36b2da1ece2c" />
 
-**A note on refining items with a base level higher than 0**
-
-To refine a level 0 dagger, you have to use 2 silver to cover the item's base cost. However, the rules in the Battlezoo books are unclear on how to handle Refining items that have a base level higher than 0, such as some armors or advanced weapons, as well as magic items already existing in the PF2e books. It is up to GM interpretation on how to handle this, but one way to do so is to say that an item hits its original level immediately as soon as its original gold cost has been added to the item. By default, the module looks to the *refined* value of the item to determine its level and completely ignores what level the item had originally. If you use the aforementioned ruling, that means that you'll have to manually set the refined value of the item to the value matching its original level as soon as its original cost to "hit level 0" have been paid.
-
-For example: A set of full plate is level 2 and costs 30 GP. If you generate a refined item with the steps above, you'll get a level 0 set of full plate with value -30GP. I use 30 GP worth of parts to pay off the item's original cost. The item should now immediately be level 2, but the refined value of the item is 0, so the module will set the item's level to 0. To fix this, edit the refined item and set the refined value to be 20 GP, correctly setting this set of full plate's level to 2.
-
-After that is done, the item can be further refined using the following steps normally.
-
 #### Increasing the item's level
 
 1. Click the pencil-and-paper icon to edit this item, then click Edit Refined Item to open the "Edit contained materials" window (see image in step 3 of above)
